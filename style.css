@@ -1,0 +1,43 @@
+@font-face{font-family:Overpass;src:url(overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#10213c;--blue:#2a5695;--deep:#17355f;--side:max(1.25rem,5vw);--drop:clamp(2.25rem,5vw,4rem);--deck:clamp(.5rem,1vw,.85rem)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep);interpolate-size:allow-keywords}
+body{margin:0;color:var(--ink);font:1.125rem/1.55 Overpass,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid currentcolor;outline-offset:4px;border-radius:4px}
+
+/* Above the water: one sentence, one button, and the name standing on the pier by its lighthouse. */
+.sky{background:#fff;min-height:min(74svh,21rem + 30vw);display:flex;flex-direction:column;align-items:flex-start;padding:clamp(2rem,5vw,4rem) var(--side) var(--drop)}
+.lead{margin:0;font-size:clamp(1.65rem,3.4vw,2.75rem);line-height:1.18;letter-spacing:-.02em;font-weight:500;max-width:16em;text-wrap:balance}
+.button{display:inline-flex;align-items:center;min-height:3.1rem;margin-top:1.5rem;padding:.2rem 1.5rem 0;border-radius:99px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+.button:hover{background:var(--ink)}
+.button:focus-visible{outline-color:var(--blue);border-radius:99px}
+.pier{display:flex;align-items:baseline;gap:.14em;margin-top:auto;padding-top:.5em;font-size:clamp(3.3rem,15.4vw,14rem)}
+h1{margin:0;font-size:1em;line-height:0;font-weight:800;letter-spacing:-.045em}
+.light{position:relative;flex:none;width:.74em}
+.light svg{display:block;width:100%}
+.light i{position:absolute;right:-.12em;width:200vw}
+.deck{top:100%;height:var(--deck);background:var(--ink)}
+.piles,.under{--gap:clamp(3rem,8vw,7rem);background:repeating-linear-gradient(to left,transparent 0 .5rem,var(--post) .5rem calc(.5rem + var(--w)),transparent calc(.5rem + var(--w)) var(--gap));--w:clamp(.4rem,.8vw,.7rem)}
+.piles{--post:var(--ink);top:100%;height:var(--drop)}
+.under{--post:#1b3f75;top:calc(100% + var(--drop));height:clamp(4rem,9vw,8rem);z-index:2;-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+.light .beam{right:auto;left:60%;top:26%;width:7em;height:1.25em;transform:translateY(-50%);background:linear-gradient(to right,#ffdf8a,#fff3cf 45%,#fff0);clip-path:polygon(0 44%,100% 0,100% 100%,0 56%);animation:shine 7s ease-in-out infinite alternate}
+.light>svg:not(.mirror){position:relative}
+@keyframes shine{from{opacity:.55}to{opacity:1}}
+.light .mirror{position:absolute;left:0;top:calc(100% + var(--drop));z-index:2;transform:scaleY(-1);opacity:.38;-webkit-mask:linear-gradient(to top,#000,transparent 42%);mask:linear-gradient(to top,#000,transparent 42%)}
+
+/* Below it: everything else, closed until you ask. */
+.water{position:relative;background:linear-gradient(var(--blue),var(--deep));color:#fff;padding:clamp(6rem,13vw,11rem) var(--side) 2.25rem}
+details{border-top:1px solid rgb(255 255 255/.24)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:clamp(4.25rem,7vw,6rem);font-size:clamp(1.35rem,2.6vw,2rem);font-weight:600;letter-spacing:-.015em;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:1.25rem;height:1.25rem;background:linear-gradient(currentcolor,currentcolor) center/100% 2px no-repeat,linear-gradient(currentcolor,currentcolor) center/2px 100% no-repeat;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0;padding-bottom:2rem;max-width:36rem;font-size:1.2rem;color:#e3ebf6}
+.water a{color:#fff;text-underline-offset:.2em}
+details::details-content{height:0;overflow:clip;transition:height .25s,content-visibility .25s allow-discrete}
+details[open]::details-content{height:auto}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;border-top:1px solid rgb(255 255 255/.24);padding-top:1.5rem;font-size:1rem;color:#c9d6ea}
+address{font-style:normal}
+address span{white-space:nowrap}
+@media (max-width:40rem){.lead{font-size:2rem}}
+@media (prefers-reduced-motion:reduce){.light .beam{animation:none}summary::after,details::details-content{transition:none}}
