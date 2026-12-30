@@ -4,56 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pierstead LLC</title>
-<meta name="description" content="Pierstead LLC is a small software company in Phoenix, Arizona. We make software for people who work away from a desk.">
-<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pierstead LLC is a software company in Phoenix, Arizona. We make software for people who work away from a desk.">
+<meta name="theme-color" content="#4a78a8">
+<link rel="canonical" href="https://pierstead.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pierstead LLC">
+<meta property="og:title" content="Pierstead LLC">
+<meta property="og:description" content="Software for people who work away from a desk. Made in Phoenix, Arizona.">
+<meta property="og:url" content="https://pierstead.com/">
+<meta property="og:image" content="https://pierstead.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Pierstead",
+  "legalName": "Pierstead LLC",
+  "url": "https://pierstead.com/",
+  "logo": "https://pierstead.com/apple-touch-icon.png",
+  "email": "hello@pierstead.com",
+  "foundingDate": "2026",
+  "founder": { "@type": "Person", "name": "Wenzel Escudero Revuelta", "jobTitle": "Owner", "email": "wenzel@pierstead.com" },
+  "address": { "@type": "PostalAddress", "streetAddress": "4539 N 22nd St # 10355", "addressLocality": "Phoenix", "addressRegion": "AZ", "postalCode": "85016-4639", "addressCountry": "US" },
+  "brand": { "@type": "Brand", "name": "Clasp", "url": "https://helloclasp.com/" }
+}
+</script>
 </head>
 <body>
-<header class="sky">
-  <p class="lead">We make software for people who work away from a desk.</p>
-  <a class="button" href="mailto:hello@pierstead.com">Email us</a>
-  <div class="pier">
-    <h1>Pierstead</h1>
-    <div class="light" aria-hidden="true">
-      <i class="beam"></i>
-      <svg viewBox="0 0 120 240">
-        <path fill="#d8402b" d="M28 224 40 86h40l12 138z"/>
-        <path fill="#e6edf7" d="M31 190h58l-2.800-32H33.800zM36.600 126h46.800l-2.800-32H39.400z"/>
-        <path fill="#10213c" opacity=".2" d="M72 224 67 86h13l12 138z"/>
-        <path fill="#10213c" d="M51 224v-17a9 9 0 0 1 18 0v17zM56 150v-9a4 4 0 0 1 8 0v9zM20 240l4-17h72l4 17zM30 78h60v9H30zM36 47 60 20l24 27z"/>
-        <path fill="#ffd66b" d="M45 47h30v31H45z"/>
-        <path fill="none" stroke="#10213c" stroke-width="3" d="M46.500 47v31M60 47v31M73.500 47v31M32 65h56M32 65v14M88 65v14M60 24V8"/>
-        <circle cx="60" cy="8" r="4.500" fill="#10213c"/>
-      </svg>
-      <i class="deck"></i><i class="piles"></i><i class="under"></i>
-      <svg class="mirror" viewBox="0 0 120 240"><path fill="#e8604d" d="M28 240 40 86h40l12 154z"/><path fill="#e6edf7" d="M31 190h58l-2.800-32H33.800z"/></svg>
-    </div>
+<header class="hero">
+  <picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="pier-tall-800.webp 800w, pier-tall.webp 1290w" sizes="100vw">
+    <img src="pier-wide-1600.webp" srcset="pier-wide-1600.webp 1600w, pier-wide.webp 2880w" sizes="100vw" width="2880" height="1620" alt="A red and white lighthouse at the end of a wooden pier at dusk, its light sweeping over calm water" fetchpriority="high">
+  </picture>
+  <nav aria-label="Main">
+    <a class="name" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.300 10h7.400l1.500 11H6.800zM7 7.200h10v1.700H7zM9 4.700 12 2l3 2.700v1.600H9zM4 21.800h16"/></svg>Pierstead</a>
+    <a href="#make">What we make</a>
+    <a href="#company">Company</a>
+    <a class="solid" href="#contact">Contact</a>
+  </nav>
+  <div class="words" id="top">
+    <h1>Software for people who work away from a desk.</h1>
+    <p><a class="button" href="mailto:hello@pierstead.com">Email us</a> <a class="button glass" href="#make">What we make</a></p>
   </div>
 </header>
 
-<main class="water">
-  <details>
-    <summary>What we make</summary>
-    <p>Simple tools for people who spend the day with customers. The first is <a href="https://helloclasp.com/">Clasp</a>, which writes the follow-up email after a meeting.</p>
-  </details>
-  <details>
-    <summary>Who we are</summary>
-    <p>A small software company in Phoenix, Arizona. We started in 2026.</p>
-  </details>
-  <details>
-    <summary>Your privacy</summary>
-    <p>This site has no cookies and no trackers. Clasp has its own <a href="https://helloclasp.com/privacy">privacy policy</a> and <a href="https://helloclasp.com/terms">terms</a>.</p>
-  </details>
-  <details>
-    <summary>Contact</summary>
-    <p>Email <a href="mailto:hello@pierstead.com">hello@pierstead.com</a>, or write to us at the address below.</p>
-  </details>
-  <footer>
-    <span>&copy; 2026 Pierstead LLC</span>
-    <address>4539 N 22nd St, Unit 10355, <span>Phoenix, AZ 85016</span></address>
-  </footer>
+<main>
+  <section id="make">
+    <h2>What we make</h2>
+    <a class="product" href="https://helloclasp.com/">
+      <svg viewBox="0 0 256 256" aria-hidden="true"><g transform="translate(29.540 26.370) scale(.794)"><path d="M118 28H184C204 28 220 42 220 60C220 72 210 80 196 80H118C104 80 92 68 92 54C92 40 104 28 118 28Z"/><path d="M60 78C78 78 92 92 92 110V146C92 164 78 178 60 178C42 178 28 164 28 146V110C28 92 42 78 60 78Z"/><path d="M118 176H196C210 176 220 184 220 196C220 214 204 228 184 228H118C104 228 92 216 92 202C92 188 104 176 118 176Z"/></g></svg>
+      <span><b>Clasp</b> Talk for a minute after a customer meeting. Clasp writes the follow-up email, and you press Send.</span>
+      <i>helloclasp.com</i>
+    </a>
+  </section>
+
+  <section id="company">
+    <h2>The company</h2>
+    <dl>
+      <div><dt>Name</dt><dd>Pierstead LLC</dd></div>
+      <div><dt>Owner</dt><dd>Wenzel Escudero Revuelta<br><a href="mailto:wenzel@pierstead.com">wenzel@pierstead.com</a></dd></div>
+      <div><dt>Address</dt><dd><address>4539 N 22nd St # 10355<br>Phoenix, AZ 85016-4639</address></dd></div>
+      <div><dt>Started</dt><dd>2026, in Arizona</dd></div>
+    </dl>
+  </section>
+
+  <section id="questions">
+    <h2>Questions</h2>
+    <div>
+      <details>
+        <summary>Who is behind Clasp?</summary>
+        <p>We are. Pierstead LLC makes and runs Clasp.</p>
+      </details>
+      <details>
+        <summary>How do billing and refunds work?</summary>
+        <p>Renewals, cancelling and refunds are in <a href="https://helloclasp.com/terms">Clasp’s terms</a>. If a charge looks wrong, <a href="mailto:hello@pierstead.com">email us</a>.</p>
+      </details>
+      <details>
+        <summary>What happens to my information?</summary>
+        <p>This site has no cookies and no trackers. Here is <a href="privacy.html">our privacy page</a>, and <a href="https://helloclasp.com/privacy">the one for Clasp</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Say hello.</h2>
+    <p><a href="mailto:hello@pierstead.com">hello@pierstead.com</a></p>
+  </section>
 </main>
+
+<footer>
+  <span>© 2026 Pierstead LLC</span>
+  <span>4539 N 22nd St # 10355, Phoenix, AZ 85016-4639</span>
+  <a href="privacy.html">Privacy</a>
+</footer>
 </body>
 </html>
